@@ -22,6 +22,3 @@
     $xml = traits\array_xml::extent('inf')->build(array('key' => 'value'));
     
 Больше примеров в example.php
-
-WhatsApp: +79773904520, skype: SmakPHP  
-Telegram: https://t.me/AndreyMt2
