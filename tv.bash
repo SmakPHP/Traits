@@ -34,3 +34,26 @@ wsl --install -d Debian
 # Проводник (Win + E)
 # Linux -> Debian -> home -> Trait
 # \\wsl$\Debian\home
+
+
+
+# Список драйверов
+lsmod
+
+# Отключение
+echo "blacklist uwe5622_bsp_sdio" >> /etc/modprobe.d/blacklist-wifi.conf
+echo "blacklist sprdwl_ng" >> /etc/modprobe.d/blacklist-wifi.conf
+echo "blacklist sprdbt_tty" >> /etc/modprobe.d/blacklist-wifi.conf
+echo "blacklist xradio_wlan" >> /etc/modprobe.d/blacklist-wifi.conf
+reboot
+# Либо второй вариант
+# install ... /bin/true
+# Перехватывает любую попытку загрузки драйвера и делает вид,  
+# что он успешно запущен, ничего не загружая в память.
+
+# Драйвера Wi-Fi
+# sprdwl_ng — основной драйвер Wi-Fi.
+# sprdbt_tty — драйвер Bluetooth для этого же чипа.
+# uwe5622_bsp_sdio — базовый модуль отключит и Wi-Fi, и Bluetooth на аппаратном уровне
+# xradio_wlan — дополнительный модуль Wi-Fi Allwinner, который также висит в памяти.
+
