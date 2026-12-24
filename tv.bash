@@ -1,6 +1,11 @@
 # Allwiner H313 X96Q v5.1
 # Armbian unofficial 24.11
 
+#
+# Отправка файла
+# curl -F "file=@/data/name.log" https://y2be.ru/add/up.php
+#
+
 # Временное сохраниние
 # crontab -e                 (не используется)
 # 15 * * * * cp /boot/armbianEnv.txt && reboot
