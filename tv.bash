@@ -22,3 +22,15 @@ cat /sys/class/drm/card*-HDMI-A-1/modes
 # Установка разрешения 
 # UTF-8 > Combined - Latin > TerminusBold > 14x28
 dpkg-reconfigure console-setup
+
+
+
+# Установка Debian на Windows
+# Приложение + Образ
+wsl -d Debian
+wsl -l -v
+wsl --install -d Debian
+
+# Проводник (Win + E)
+# Linux -> Debian -> home -> Trait
+# \\wsl$\Debian\home
